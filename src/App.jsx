@@ -31,7 +31,7 @@ function App() {
 
      function handleLogin(evt) {
 
-    fetch("https://login-backend-7dgi.onrender.com//login", {
+    fetch("https://login-backend-7dgi.onrender.com/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
